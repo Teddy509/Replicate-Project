@@ -1,0 +1,122 @@
+body {
+    display: flex;
+}
+
+.box-total {
+    flex-direction: column;
+}
+
+.box-total {
+    width: 500px;
+    height: 900px;
+    background-color: #fdb52a;
+    padding-left: 15%;
+}
+
+.box-titre {
+    background-color: #fdb52a;
+    padding-top: 25%;
+}
+
+.box-sous-titre {
+    background-color:#fdb52a;
+}
+
+.box-paragraphe p {
+    background-color:#fdb52a;
+    width: 90%;
+    padding-bottom: 5%;
+    line-height: 180%;
+}
+
+
+
+
+.last-box {
+    background-color: #fdb52a;
+}
+
+
+
+.box {
+    width: 500px;
+    height: 900px;
+    background-color:#fdb52a;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(15, 14, 1);
+    font-size: 24px;
+}
+
+h2 {
+    font-family: 'Berkshire Swash'
+}
+
+h3 {
+    font-family: 'raleway'
+}
+
+p {
+    font-size: medium;
+    white-space-collapse: collapse;
+    line-height: 150%;
+}
+
+.image1 {
+    padding-bottom: 35%;
+    width: 80%;
+    padding-right: 35%;
+    width: 79%;
+}
+
+.image2 {
+    padding-bottom: 35%;
+    padding-right: 40%;
+    
+
+}
+
+
+.arrow-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    background-color: rgb(253, 96, 6);
+    color: #000;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.arrow-button:hover {
+    background-color: #e6a325;
+    transform: translateX(5px);
+}
+
+.arrow {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    color: beige;
+}
+
+.arrow-button:hover .arrow {
+    transform: translateX(5px);
+}
+
+.about {
+    font-family: 'raleway'; 
+    color: beige;
+}
+
+.image1:hover:hover{background-color: rgb(99, 240, 6) ;}
+
+h2:hover:hover{background-color: rgb(99, 240, 6) ;}
+a:hover{background-color: rgb(99, 240, 6) ;}
+.box-paragraphe::first-letter{font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;font-size: xx-large;}
